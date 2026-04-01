@@ -1,8 +1,14 @@
+## Langue / Language
+
+[Francais](./FR-Home) | [English](./EN-Home)
+
+---
+
 Welcome to the eadkp wiki!
 
-Eadkp est un projet open-source qui vise à fournir une plateforme de développement pour créer des applications externes pour la calculatrice NumWorks.
+Eadkp is an open-source project that aims to provide a development platform to create external applications for the NumWorks calculator.
 
 ## Quick Start
-- [Quick Start](./Quick-Start)
-- [Exportation & Compilation](./Compilation)
-- [Simulateur](./Simulator)
+- [Quick Start](./EN-Quick-Start)
+- [Export & Compilation](./EN-Compilation)
+- [Simulator](./EN-Simulator)
