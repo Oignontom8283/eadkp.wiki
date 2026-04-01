@@ -63,5 +63,5 @@ chmod +x ./shell.sh
 
 ## Next steps
 
-- [Compile/export your application](./EN-Compilation)
-- [Run the simulator locally](./EN-Simulator)
+- [Compile/export your application](./Compilation)
+- [Run the simulator locally](./Simulator)

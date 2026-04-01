@@ -3,7 +3,7 @@
 We will see how to run the NumWorks calculator simulator locally, so you can test your application without transferring it to your calculator.
 
 ## Prerequisites
-- [Quick Start](./EN-Quick-Start)
+- [Quick Start](./Quick-Start)
 
 ## Launching the simulator
 

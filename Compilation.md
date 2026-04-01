@@ -3,7 +3,7 @@
 We will see how to compile your application, more specifically how to export it as a `.nwa` package (application format for NumWorks calculators).
 
 ## Prerequisites
-- [Quick Start](./EN-Quick-Start)
+- [Quick Start](./Quick-Start)
 
 ## Compilation
 
