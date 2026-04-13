@@ -13,11 +13,7 @@ We will see how to run the NumWorks calculator simulator locally, so you can tes
 Make sure you are inside the Docker container.
 
 ```bash
-chmod +x ./shell.sh
-```
-
-```bash
-./shell.sh
+./docker.sh shell
 ```
 
 Then start the simulator with the following command:

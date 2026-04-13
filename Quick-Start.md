@@ -25,10 +25,10 @@ cd my_app
 The base project uses Docker to simplify installation of the environment required to run the application.
 
 ```bash
-chmod +x ./start.sh
+chmod +x ./docker.sh
 ```
 ```bash
-./start.sh
+./docker.sh start
 ```
 
 > [!NOTE]
@@ -55,10 +55,7 @@ You can now work inside your Docker container as if you were working on your loc
 In your terminal, use the script to access the Docker container.
 
 ```bash
-chmod +x ./shell.sh
-```
-```bash
-./shell.sh
+./docker.sh shell
 ```
 
 ## Next steps
