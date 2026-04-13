@@ -1,6 +1,5 @@
 # eadk
 
-`eadk`, pour *Epsilon Application Development Kit*, est le nom du SDK fourni par NumWorks dans
-son dépôt [epsilon-sample-app-rust](https://github.com/numworks/epsilon-sample-app-rust). Il sert de base au développement d’applications externes en Rust.
+`eadk`, for *Epsilon Application Development Kit*, is the name of the SDK provided by NumWorks in their repository [epsilon-sample-app-rust](https://github.com/numworks/epsilon-sample-app-rust). It serves as a base for developing external applications in Rust.
 
-Ce SDK est relativement limité : il sert principalement de wrapper autour de l’ABI d’Epsilon et ne fournit pas réellement de fonctionnalités supplémentaires.
+This SDK is relatively limited: it mainly acts as a wrapper around the Epsilon ABI and does not really provide additional features.

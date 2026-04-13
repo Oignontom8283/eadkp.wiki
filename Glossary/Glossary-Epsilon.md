@@ -1,17 +1,11 @@
 # Epsilon
 
-Epsilon est le système d’exploitation des calculatrices NumWorks.
+Epsilon is the operating system of NumWorks calculators.
 
-Par « système d’exploitation », on entend ici le firmware de la calculatrice, et non un OS au sens de Windows ou Linux.
-Il s’agit d’un programme embarqué reposant sur une architecture ARM Cortex-M7.
+By "operating system" we mean the calculator's firmware, not an OS in the sense of Windows or Linux. It is an embedded program based on an ARM Cortex-M7 architecture.
 
-Epsilon est un système semi-fermé, une partie de son code est accessible, notamment le userland ([disponible ici](https://github.com/numworks/epsilon)),
-mais le kernel ainsi que le bootloader restent fermés (ce dernier étant verrouillé).
+Epsilon is a semi-closed system: part of its code is accessible, notably the userland ([available here](https://github.com/numworks/epsilon)), but the kernel and the bootloader remain closed (the latter being locked).
 
-Cela n’a pas toujours été le cas. Avant la version 16 d’Epsilon, l’intégralité du code était réellement open source.
-Cependant, à la suite de problèmes liés à la certification du mode examen, NumWorks a décidé de fermer une partie du code.
+This was not always the case. Before version 16 of Epsilon, all the code was truly open source. However, following issues related to exam mode certification, NumWorks decided to close part of the code.
 
-Epsilon n’est pas le seul système disponible pour les calculatrices NumWorks. Il existe d’autres alternatives,
-comme [Omega](https://getomega.dev/) ou [Upsilon](https://getupsilon.web.app/) (des forks du projet). Toutefois, si votre calculatrice possède une version d’Epsilon
-supérieure ou égale à 16 (ce qui est le cas de tous les modèles N0115 et N0120) alors le bootloader est verrouillé,
-et il n’est pas possible d’installer un autre système que la version officielle d’Epsilon.
+Epsilon is not the only system available for NumWorks calculators. There are other alternatives, such as [Omega](https://getomega.dev/) or [Upsilon](https://getupsilon.web.app/) (forks of the project). However, if your calculator has an Epsilon version greater than or equal to 16 (which is the case for all N0115 and N0120 models), then the bootloader is locked, and it is not possible to install any system other than the official Epsilon version.

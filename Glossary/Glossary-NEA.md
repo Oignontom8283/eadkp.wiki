@@ -1,8 +1,7 @@
 # NEA
 
-L’abréviation NEA signifie « NumWorks External Application ». Elle désigne les applications externes pour les calculatrices NumWorks.
+The abbreviation NEA stands for "NumWorks External Application." It refers to external applications for NumWorks calculators.
 
-À ne pas confondre avec [NWA](Glossary-NWA).
+Not to be confused with [NWA](Glossary-NWA).
 
-À noter que le terme NEA n’est généralement pas utilisé dans la communauté. Il s’agit principalement d’un terme inventé pour les besoins de cette documentation,
-afin d’éviter de devoir réécrire à chaque fois « application externe pour les calculatrices NumWorks ».
+Note that the term NEA is generally not used in the community. It is mainly a term invented for the purposes of this documentation, to avoid having to repeatedly write "external application for NumWorks calculators."

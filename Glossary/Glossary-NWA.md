@@ -1,17 +1,12 @@
 # NWA
 
-Le format de package NWA, pour **N**um**W**orks **A**pplication, est le format d’application utilisé par les calculatrices NumWorks.
+The NWA package format, for **N**um**W**orks **A**pplication, is the application format used by NumWorks calculators.
 
-Il s’agit d’un format de fichier binaire contenant l’ensemble des ressources liées (*linkées*) et compilées d’une application,
-prêt à être installé sur une calculatrice NumWorks.
+It is a binary file format containing all the linked and compiled resources of an application, ready to be installed on a NumWorks calculator.
 
-Il est obtenu à partir du build de l’application (cible matérielle), qu’il faut fournir à [nwlink](https://www.npmjs.com/package/nwlink?activeTab=readme),
-l’outil de linkage officiel fourni par NumWorks.
-Bien qu’il ne s’agisse pas d’un outil open source, il reste indispensable pour distribuer une application.
+It is obtained from the build of the application (hardware target), which must be provided to [nwlink](https://www.npmjs.com/package/nwlink?activeTab=readme), the official linking tool provided by NumWorks. Although it is not an open source tool, it remains essential for distributing an application.
 
-Pour installer une application sur votre calculatrice, il vous faudra donc disposer du fichier au format NWA (ex. : `my_cool_game.nwa`),
-puis suivre ce guide communautaire : [How to install](https://yaya-cout.github.io/Nwagyu/guide/help/how-to-install.html).
+To install an application on your calculator, you will need the file in NWA format (e.g.: `my_cool_game.nwa`), then follow this community guide: [How to install](https://yaya-cout.github.io/Nwagyu/guide/help/how-to-install.html).
 
 > [!NOTE]
-> Pour le simulateur, il faut utiliser le build brut (`.so`, `.dll`, `.dylib`, etc.) et non le fichier NWA,
-> car le NWA est compilé pour l’architecture de la calculatrice et non pour celle de votre ordinateur.
+> For the simulator, you must use the raw build (`.so`, `.dll`, `.dylib`, etc.) and not the NWA file, because the NWA is compiled for the calculator's architecture and not for your computer's architecture.

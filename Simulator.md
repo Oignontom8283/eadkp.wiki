@@ -5,12 +5,12 @@ We will see how to run the NumWorks calculator simulator locally, so you can tes
 ## Prerequisites
 - [Quick Start](./Quick-Start)
 
-## Launching the simulator
+## Launching the Simulator
 
 > [!IMPORTANT]
 > You must use your OS terminal (not an IDE terminal)
 
-Make sure you are inside the Docker container.
+Make sure you are inside the Docker container:
 
 ```bash
 ./docker.sh shell
