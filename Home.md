@@ -6,4 +6,4 @@ Eadkp is a set of tools and presets for developing external applications for the
 - [Quick Start](./Quick-Start)
 - [Export & Compilation](./Compilation)
 - [Simulator](./Simulator)
-- [Install on your calculator (Nwagyu)](https://yaya-cout.github.io/Nwagyu/guide/help/how-to-install.html)
+- [Install on your calculator](https://yaya-cout.github.io/Nwagyu/guide/help/how-to-install.html)
