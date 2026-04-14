@@ -1,6 +1,8 @@
 # Welcome to the Eadkp wiki!
 
-Eadkp, pour *Epsilon Application Development Kit Plus*, est un ensemble d’outils visant à faciliter le développement d’applications externes pour les calculatrices NumWorks.
+Eadkp, pour *Epsilon Application Development Kit Plus*,
+est un ensemble d’outils visant à faciliter le développement en Rust d’applications externes pour les calculatrices NumWorks.
+En fournissant de lourd abstractions, fonctionnalités et outils de développement.
 
 Tout d’abord, il faut bien différencier Eadkp / EADKP de `eadkp`.
 Eadkp avec un « E » majuscule (ou EADKP) désigne l’ensemble des outils,
