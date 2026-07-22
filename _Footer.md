@@ -1,1 +1,0 @@
-Eadkp is in no way affiliated with NumWorks.
